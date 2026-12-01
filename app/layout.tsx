@@ -27,7 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
 const shareTitle = 'Acosta AI'
 const shareDescription = 'Education-first AI for students — think, study, and explore.'
 const shareImage = 'https://acosta-ai.com/og-image.png'
-const shareImageAlt = 'Acosta AI logo and Learn smarter tagline above a chat prompt on a dark background.'
+const shareImageAlt = 'Acosta AI’s Learn smarter headline above a chat prompt, framed by a blue and purple glow.'
 
 export const metadata: Metadata = {
   openGraph: {
