@@ -92,8 +92,6 @@ export function HeroSection() {
             <div className="flex flex-col items-center">
               <a
                 href={PLATFORM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-black transition hover:scale-[1.02] sm:w-auto"
               >
                 {fools && !user ? fools.heroPrimary : labels.primary}
@@ -173,7 +171,7 @@ function HeroPrompt({ placeholder }: { placeholder: string }) {
   const send = () => {
     const prompt = value.trim();
     if (!prompt) return;
-    window.open(`${PLATFORM_URL}/?prompt=${encodeURIComponent(prompt)}&send=true`, "_blank");
+    window.location.assign(`${PLATFORM_URL}/?prompt=${encodeURIComponent(prompt)}&send=true`);
   };
 
   return (

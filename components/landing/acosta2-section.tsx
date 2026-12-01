@@ -109,8 +109,6 @@ export function Acosta2Section() {
                 <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">Same Acosta. A whole new level of possibility.</p>
                 <a
                   href={PLATFORM_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="mt-10 inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-black transition hover:scale-[1.02]"
                 >
                   Try Acosta 2

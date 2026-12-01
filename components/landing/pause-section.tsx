@@ -37,8 +37,6 @@ export function PauseSection() {
             <Reveal delay={0.18}>
               <a
                 href={pauseUrl}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-emerald-400"
               >
                 Take five. Think differently.
@@ -52,8 +50,6 @@ export function PauseSection() {
               <StaggerItem key={game.id}>
                 <a
                   href={`${pauseUrl}/${game.id}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="group block h-full rounded-3xl border border-foreground/10 bg-foreground/[0.025] p-6 transition-all hover:-translate-y-1 hover:border-emerald-500/40 hover:bg-emerald-500/[0.04]"
                 >
                   <h3 className="text-xl font-semibold">{game.name}</h3>

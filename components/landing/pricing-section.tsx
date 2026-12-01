@@ -285,8 +285,6 @@ export function PricingSection() {
 
                   <a
                     href={getPlatformSubscriptionUrl(cardPlan)}
-                    target="_blank"
-                    rel="noreferrer"
                     className={`w-full py-4 flex items-center justify-center gap-2 text-sm font-medium transition-all group ${accent.cta}`}
                   >
                     {cardCta}
@@ -354,7 +352,7 @@ export function PricingSection() {
             </span>
           </div>
           <FoolsDodge width={200} height={72}>
-          <a href={PLATFORM_URL} target="_blank" rel="noreferrer" className="link-wipe text-sm hover:text-foreground transition-colors">
+          <a href={PLATFORM_URL} className="link-wipe text-sm hover:text-foreground transition-colors">
             {user ? labels.primaryShort : "Open app"}
           </a>
           </FoolsDodge>

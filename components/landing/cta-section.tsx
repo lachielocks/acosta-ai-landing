@@ -44,8 +44,6 @@ export function CtaSection() {
           <div className="relative z-10 flex justify-center md:shrink-0">
             <a
               href={PLATFORM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
               className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-foreground px-6 py-3.5 text-sm font-semibold text-background transition-all hover:-translate-y-0.5 hover:opacity-90 active:translate-y-0 sm:w-auto"
             >
               {fools && !user ? fools.ctaButton : labels.cta}

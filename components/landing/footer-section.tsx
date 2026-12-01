@@ -78,8 +78,8 @@ export function FooterSection() {
                         <a
                           href={link.href}
                           className="link-wipe text-sm text-muted-foreground hover:text-[color:var(--season-accent)] transition-colors"
-                          target="_blank"
-                          rel="noreferrer"
+                          target={link.href === PLATFORM_URL ? undefined : "_blank"}
+                          rel={link.href === PLATFORM_URL ? undefined : "noreferrer"}
                         >
                           <span className="inline-flex items-center gap-1.5">
                             {link.name}

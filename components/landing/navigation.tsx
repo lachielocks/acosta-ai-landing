@@ -139,8 +139,6 @@ export function Navigation() {
   const ctaButton = isSignedIn ? (
     <a
       href={PLATFORM_URL}
-      target="_blank"
-      rel="noopener noreferrer"
       className="group relative inline-flex h-[38px] sm:h-[44px] items-center gap-1.5 rounded-full border border-white/10 bg-[#26232e]/70 px-3.5 sm:px-4 text-xs sm:text-sm font-medium text-white shadow-md backdrop-blur-xl transition-all duration-300 hover:border-white/20 hover:bg-[#34303f] hover:scale-[1.02] active:scale-[0.98]"
     >
       <span>{labels.nav}</span>
@@ -149,8 +147,6 @@ export function Navigation() {
   ) : (
     <a
       href={PLATFORM_URL}
-      target="_blank"
-      rel="noopener noreferrer"
       className="group relative inline-flex h-[38px] sm:h-[44px] items-center gap-1.5 rounded-full bg-white px-3.5 sm:px-4.5 text-xs sm:text-sm font-medium text-zinc-950 shadow-md transition-all duration-300 hover:bg-white/90 hover:scale-[1.02] active:scale-[0.98]"
     >
       <span>{fools?.nav.cta ?? "Get started"}</span>

@@ -140,8 +140,6 @@ export function FaqSection() {
                         You can sign up and start using it right now at{" "}
                         <a
                           href="https://app.acosta-ai.com"
-                          target="_blank"
-                          rel="noreferrer"
                           className="link-wipe hover:text-foreground"
                         >
                           app.acosta-ai.com
