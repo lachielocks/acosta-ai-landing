@@ -24,7 +24,26 @@ const jetbrainsMono = JetBrains_Mono({
   variable: '--font-jetbrains'
 });
 
+const shareTitle = 'Acosta AI'
+const shareDescription = 'Education-first AI for students — think, study, and explore.'
+const shareImage = 'https://acosta-ai.com/og-image.png'
+const shareImageAlt = 'Acosta AI logo and Learn smarter tagline above a chat prompt on a dark background.'
+
 export const metadata: Metadata = {
+  openGraph: {
+    type: 'website',
+    siteName: shareTitle,
+    title: shareTitle,
+    description: shareDescription,
+    url: 'https://acosta-ai.com',
+    images: [{ url: shareImage, width: 1200, height: 630, alt: shareImageAlt }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: shareTitle,
+    description: shareDescription,
+    images: [{ url: shareImage, alt: shareImageAlt }],
+  },
   metadataBase: new URL('https://www.acosta-ai.com'),
   title: 'Acosta AI - Learn Smarter',
   description: 'Acosta AI is a private, student-first learning platform with tutoring, exam prep, and teacher tools.',
