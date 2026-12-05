@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState } from "react";
 import { ArrowRight, Check, Sparkles, Leaf, PackageOpen, Heart } from "lucide-react";
 import { usePlatformUser } from "@/hooks/use-platform-user";
 import {
@@ -12,6 +12,7 @@ import {
   planToKey,
 } from "@/lib/platform-user";
 import { useFools, FoolsDodge } from "@/components/season/fools";
+import { Reveal } from "@/components/landing/reveal";
 
 type PlanAccent = "neutral" | "blue" | "pink";
 
@@ -137,36 +138,20 @@ const plans: Array<{
 
 export function PricingSection() {
   const [isAnnual, setIsAnnual] = useState(false);
-  const [isVisible, setIsVisible] = useState(false);
-  const sectionRef = useRef<HTMLElement>(null);
   const fools = useFools();
   const { user } = usePlatformUser();
   const labels = getPlatformCtaLabels(user);
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) setIsVisible(true);
-      },
-      { threshold: 0.2, rootMargin: "0px 0px -20% 0px" }
-    );
-
-    if (sectionRef.current) observer.observe(sectionRef.current);
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <section id="pricing" ref={sectionRef} className="relative py-28 lg:py-36">
+    <section id="pricing" className="relative py-28 lg:py-36">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div className="grid lg:grid-cols-12 gap-8 mb-16">
-          <div className="lg:col-span-8">
+          <Reveal className="lg:col-span-8">
             <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground mb-8">
               <span className="w-12 h-px bg-foreground/30" />
               {fools?.pricingEyebrow ?? "Pricing"}
             </span>
-            <h2 className={`text-4xl sm:text-5xl md:text-7xl lg:text-[112px] font-display tracking-tight leading-[0.9] transition-all duration-1000 ${
-              isVisible ? "opacity-100 translate-y-0 blur-0 scale-100" : "opacity-0 translate-y-8 blur-md scale-[0.98]"
-            }`}>
+            <h2 className="text-4xl sm:text-5xl md:text-7xl lg:text-[112px] font-display tracking-tight leading-[0.9]">
               {fools?.pricingHeading[0] ?? "Learn with"}
               <br />
               <span className="text-muted-foreground">{fools?.pricingHeading[1] ?? "confidence."}</span>
@@ -176,13 +161,12 @@ export function PricingSection() {
                 {labels.pricingIntro}
               </p>
             )}
-          </div>
+          </Reveal>
 
           <div className="lg:col-span-4 flex items-end lg:justify-end">
-            <div
-              className={`transition-all duration-1000 delay-100 ${
-                isVisible ? "opacity-100 blur-0 scale-100" : "opacity-0 blur-md scale-[0.98]"
-              }`}
+            <Reveal
+              hiddenClassName="opacity-0 scale-[0.98] md:blur-md"
+              visibleClassName="opacity-100 blur-0 scale-100"
             >
               <div className="inline-flex items-center gap-2 rounded-full border border-foreground/15 bg-foreground/[0.03] p-1 text-sm">
                 <button
@@ -198,7 +182,7 @@ export function PricingSection() {
                   Annual
                 </button>
               </div>
-            </div>
+            </Reveal>
           </div>
         </div>
 
@@ -211,9 +195,13 @@ export function PricingSection() {
               const foolsPlan = fools?.plans[plan.name];
               const cardCta = getPricingCardCta(user, cardPlan, foolsPlan?.cta ?? plan.cta);
               return (
-              <div
+              <Reveal
                 key={plan.name}
-                className={`relative bg-background border transition-all duration-700 ${
+                delayMs={index * 100}
+                durationClassName="duration-700"
+                hiddenClassName="opacity-0 translate-y-12 scale-[0.98] md:blur-md"
+                visibleClassName="opacity-100 translate-y-0 blur-0 scale-100"
+                className={`relative bg-background border ${
                   accent.cardBorder
                 } ${
                   isYourPlan
@@ -221,12 +209,7 @@ export function PricingSection() {
                     : plan.highlight
                     ? `${accent.cardBorderHighlight} lg:-mx-2 lg:z-10 lg:scale-105`
                     : "lg:first:-mr-2 lg:last:-ml-2"
-                } ${
-                  isVisible
-                    ? "opacity-100 translate-y-0 blur-0 scale-100"
-                    : "opacity-0 translate-y-12 blur-md scale-[0.98]"
                 }`}
-                style={{ transitionDelay: `${index * 100}ms` }}
               >
                 {isYourPlan && (
                   <div className="absolute -top-4 left-8 right-8 flex justify-center">
@@ -291,16 +274,16 @@ export function PricingSection() {
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                   </a>
                 </div>
-              </div>
+              </Reveal>
               );
             })}
           </div>
         </div>
 
-        <div
-          className={`mt-16 grid gap-5 md:grid-cols-2 transition-all duration-1000 delay-300 ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-          }`}
+        <Reveal
+          className="mt-16 grid gap-5 md:grid-cols-2"
+          hiddenClassName="opacity-0 translate-y-8"
+          visibleClassName="opacity-100 translate-y-0"
         >
           <div className="rounded-3xl border border-foreground/10 bg-foreground/[0.02] p-8 lg:p-10">
             <div className="mb-4 flex items-center gap-3">
@@ -332,11 +315,13 @@ export function PricingSection() {
               a way to say thanks. Non-refundable. Find it in the platform when you&apos;re ready.
             </p>
           </div>
-        </div>
+        </Reveal>
 
-        <div className={`mt-20 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 pt-12 border-t border-foreground/10 transition-all duration-1000 delay-500 ${
-          isVisible ? "opacity-100 blur-0 scale-100" : "opacity-0 blur-md scale-[0.98]"
-        }`}>
+        <Reveal
+          className="mt-20 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 pt-12 border-t border-foreground/10"
+          hiddenClassName="opacity-0 scale-[0.98] md:blur-md"
+          visibleClassName="opacity-100 blur-0 scale-100"
+        >
           <div className="flex flex-wrap gap-6 text-sm text-muted-foreground">
             <span className="flex items-center gap-2">
               <Check className="w-4 h-4 shrink-0 text-[color:var(--season-accent)]" />
@@ -356,7 +341,7 @@ export function PricingSection() {
             {user ? labels.primaryShort : "Open app"}
           </a>
           </FoolsDodge>
-        </div>
+        </Reveal>
       </div>
     </section>
   );
