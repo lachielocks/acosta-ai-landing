@@ -122,4 +122,4 @@ Files and some links are served from our own domains (acosta-ai.com, app.acosta-
 We update this list before or when we start using a new provider that receives personal information, and change the version number and effective date above. If a change would significantly affect how we handle information about you, we will also let you know in the app or by email.
 
 Acosta AI is a [Transnology](https://transnology.co) company.  
-Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).

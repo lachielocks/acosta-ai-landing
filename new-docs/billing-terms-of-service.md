@@ -12,7 +12,7 @@
 
 These Billing Terms of Service (**Billing Terms**) explain how payments work for Acosta AI. They form part of the Acosta AI [Terms of Service](https://acosta-ai.com/terms). Payment information is handled as described in our [Privacy Policy](https://acosta-ai.com/privacy).
 
-Acosta AI is a Transnology company. Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Acosta AI is a Transnology company. Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).
 
 Questions about a payment can be sent to [billing@transnology.co](mailto:billing@transnology.co).
 
@@ -142,4 +142,4 @@ Billing questions, refund requests and cancellation help: [billing@transnology.c
 These Billing Terms are governed by the laws of New South Wales, Australia, as set out in the Terms of Service.
 
 Acosta AI is a [Transnology](https://transnology.co) company.  
-Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).

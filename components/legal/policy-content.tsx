@@ -226,7 +226,7 @@ export function PolicyFooter() {
         company.
       </p>
       <p className="mt-2 text-xs font-bold tracking-tight text-muted-foreground">
-        Trading as Lachlan Thurlow (ABN 59 312 943 638).
+        Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).
       </p>
     </div>
   );

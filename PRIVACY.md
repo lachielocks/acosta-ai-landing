@@ -107,4 +107,4 @@ You have complete control. You can delete individual chat sessions, study plans,
 For privacy inquiries, contact [support@acosta-ai.com](mailto:support@acosta-ai.com).
 
 Acosta AI is a [Transnology](https://transnology.co) company.  
-Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).

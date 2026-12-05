@@ -10,7 +10,7 @@
 
 ## 1. About this policy
 
-This Privacy Policy explains how Acosta AI handles personal information. Acosta AI is a Transnology company. Trading as Lachlan Thurlow (ABN 59 312 943 638). In this policy, **we**, **us** and **our** mean Transnology.
+This Privacy Policy explains how Acosta AI handles personal information. Acosta AI is a Transnology company. Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638). In this policy, **we**, **us** and **our** mean Transnology.
 
 We follow the Australian Privacy Principles in the *Privacy Act 1988* (Cth) (**APPs**) as the standard we hold ourselves to. We do that whether or not the Act strictly applies to a business of our size.
 
@@ -271,4 +271,4 @@ For privacy questions, access or correction requests, data exports or help delet
 **[support@acosta-ai.com](mailto:support@acosta-ai.com)**
 
 Acosta AI is a [Transnology](https://transnology.co) company.  
-Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).

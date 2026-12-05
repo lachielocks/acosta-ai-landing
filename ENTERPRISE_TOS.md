@@ -345,4 +345,4 @@ Personal accounts remain subject to the Personal Terms in addition to any school
 
 ---
 
-*Acosta AI is a Transnology product. [transnology.co](https://transnology.co) · [acosta-ai.com](https://acosta-ai.com)*
+*Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638). [transnology.co](https://transnology.co) · [acosta-ai.com](https://acosta-ai.com)*

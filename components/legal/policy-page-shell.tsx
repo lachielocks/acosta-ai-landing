@@ -67,7 +67,7 @@ export function PolicyPageShell({
             </a>{" "}
             company.
           </p>
-          <p>Trading as Lachlan Thurlow (ABN 59 312 943 638).</p>
+          <p>Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).</p>
         </footer>
       </div>
     </main>

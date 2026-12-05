@@ -81,4 +81,4 @@ For how these systems use your information, see our [Privacy Policy](https://aco
 For any safety concerns, bug reports, or to flag inappropriate behavior, please contact: **[support@acosta-ai.com](mailto:support@acosta-ai.com)**.
 
 Acosta AI is a [Transnology](https://transnology.co) company.
-Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).

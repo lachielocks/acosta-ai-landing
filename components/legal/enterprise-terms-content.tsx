@@ -580,7 +580,7 @@ export function EnterpriseTermsContent() {
       />
 
       <p className="mt-12 text-center text-sm text-muted-foreground">
-        Acosta AI is a Transnology product.{" "}
+        Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).{" "}
         <a href="https://transnology.co" className="link-wipe font-medium text-primary">
           transnology.co
         </a>{" "}

@@ -12,7 +12,7 @@
 
 These Terms of Service (**Terms**) are an agreement between you and **Transnology** (**we**, **us**, **our**). They cover your use of Acosta AI, our education-first AI study app, including chat, voice, study tools, classes, study groups, Live Quiz and the Pause puzzles.
 
-Acosta AI is a Transnology company. Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Acosta AI is a Transnology company. Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).
 
 By creating an account, continuing as a guest, or otherwise using Acosta AI, you agree to these Terms. If you don't agree, please don't use the service.
 
@@ -228,4 +228,4 @@ If any part of these Terms can't be enforced, the rest still applies. If we don'
 For questions about these Terms, support, safety concerns, or to make a complaint, email [support@acosta-ai.com](mailto:support@acosta-ai.com). For billing, email [billing@transnology.co](mailto:billing@transnology.co).
 
 Acosta AI is a [Transnology](https://transnology.co) company.  
-Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).

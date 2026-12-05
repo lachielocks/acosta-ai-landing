@@ -93,4 +93,4 @@ The interface, code, "Guardian" system, and "Liquid Ether" design are the proper
 ---
 
 Acosta AI is a [Transnology](https://transnology.co) company.  
-Trading as Lachlan Thurlow (ABN 59 312 943 638).
+Lachlan Thurlow trading as Transnology and Acosta AI (ABN 59 312 943 638).
