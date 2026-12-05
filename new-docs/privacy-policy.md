@@ -171,7 +171,7 @@ If you think an automated result is wrong, for example a mark, a blocked message
 
 ## 8. Children and young people
 
-Acosta AI is used by school students, including primary school children. We don't ask for date of birth and we don't verify age. If you are under 13, a parent, guardian or your school should be involved in setting up and supervising your use of Acosta. If you're under 18, please read this policy with a parent, guardian or teacher.
+Acosta AI is used by school students, including primary school children. We don't ask for date of birth, and we don't verify age. When you create an account, you confirm that you are 13 or older, or that you have permission from a parent or guardian. If you are under 13, a parent, guardian or your school should be involved in setting up and supervising your use of Acosta. If you're under 18, please read this policy with a parent, guardian or teacher.
 
 For all users, and especially for young people:
 

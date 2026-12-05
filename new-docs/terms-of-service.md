@@ -43,13 +43,11 @@ Acosta AI is built for learners from primary school (K–6) through high school,
 
 ### 2.2 Age
 
-Acosta AI doesn't ask for your date of birth and we don't verify your age. Because of that, we rely on the people around younger users:
+Acosta AI doesn't ask for your date of birth, and we don't verify your age. When you create an account, you confirm that you are 13 or older, or that you have permission from a parent or guardian.
 
-- If you are under 13, a parent, guardian or your school must be involved in you using Acosta AI, and should set up and supervise your use. Please don't create an account on your own.
+- If you are under 13, a parent, guardian or your school must be involved in you using Acosta AI, and should set up and supervise your use. Don't create an account without that permission.
 - If you are under 18, please read these Terms and the Privacy Policy with a parent, guardian or teacher.
 - If you are a parent or guardian and you don't want a child to use Acosta AI, or you want their information deleted, contact us at [support@acosta-ai.com](mailto:support@acosta-ai.com).
-
-You promise that you have the permission you need to use Acosta AI, whether that comes from a parent, guardian or school.
 
 ### 2.3 Accuracy
 
