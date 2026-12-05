@@ -58,8 +58,8 @@ You can upgrade, downgrade, or switch between monthly and annual billing in the 
 
 New Go monthly subscribers can get a **30-day free trial**. A trial:
 
-- is available once per account, and only if you have never had a paid Go or Max plan or a gift pass before;
-- needs a payment method to start;
+- is available once per person and per card, and only if you have never had a paid Go or Max plan, a gift pass or a free trial before, including on an account that has since been deleted (to enforce this, we keep a one-way hash of your email address and of your card's fingerprint after deletion, as described in our Privacy Policy);
+- needs a valid card to start, and requires a permanent email address (temporary inbox addresses can't be used);
 - doesn't charge you during the trial; and
 - turns into a paid Go subscription at the end of the 30 days, and we will charge the first payment automatically, unless you cancel before the trial ends.
 

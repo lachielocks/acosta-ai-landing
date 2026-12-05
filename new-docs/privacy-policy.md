@@ -154,7 +154,7 @@ When you chat or use a study tool, the AI can use your messages and files, your 
 | Decision | What it uses | What it affects |
 |---|---|---|
 | **Access limits.** Whether you can send a message or use a feature | Your plan, your usage counts for the month, top-up credits, gift passes, subscription status and your school's access status | Whether a feature is available to you. If you've reached a limit, you're told and can wait for the reset, buy a top-up or change plan |
-| **Free trial eligibility** | Whether your account or payment record has had a paid plan or gift pass before | Whether you're offered a free trial |
+| **Free trial eligibility** | Whether your account, email address or card has had a paid plan, gift pass or free trial before (including on an account since deleted), and whether your email is a temporary inbox address | Whether you're offered a free trial |
 | **Marking and feedback.** Exam Simulator, quizzes and class tasks | Your answers and the question or marking guide | A mark and feedback you see. In a class, your teacher also sees results. These marks are estimates to help you study and aren't official. A teacher or your school can disagree with them |
 | **Safety checks.** Distress detection, language filters in class chat, image safety filters, and the academic-integrity guardrails | The text of your messages and requests | Whether a support message appears, whether a class message is blocked, whether an image is made, or whether Acosta refuses a request such as writing a whole assignment |
 | **Anti-abuse checks.** Bot checks, usage rate limits and warnings about repeated abusive messages | Request patterns, browser and connection details, and recent messages | Whether a request is blocked or slowed. A person doesn't review each check |
@@ -227,6 +227,7 @@ You can clear cookies and local storage in your browser settings. Some features,
 - **Delete account** removes your account, sign-in and the content in it from our active systems, and cancels any personal subscription. It's permanent. Your work in a class that other members can see may stay for them, without your account attached to it.
 - **Technical AI request records:** about 30 days. **Live Quiz rooms:** about four hours.
 - **Payment and tax records:** we keep these as long as the law requires, even after deletion.
+- **Free trial and abuse prevention records:** after you delete your account, we keep a one-way hash of your email address and a one-way hash of your card's fingerprint (an identifier from Stripe, not your card number), only to prevent repeat free trials and abuse. They aren't linked to your name or account. We also keep a short-lived count of sign-ups per network address, stored as a hash, for about an hour to limit mass account creation.
 - **Providers and backups:** AI providers may keep request logs for a limited time for abuse monitoring under their own policies, and Stripe and Resend keep records under their own policies. Backups are deleted on the provider's normal schedule.
 - **Guest chats** stay in your browser until you clear them or sign up.
 
