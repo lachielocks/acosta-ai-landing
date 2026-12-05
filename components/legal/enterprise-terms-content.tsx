@@ -173,8 +173,10 @@ export function EnterpriseTermsContent() {
             tools, image generation, and exam simulations) recorded against the Organisation.
           </>,
           <>
-            <strong className="text-foreground">Personal Terms</strong> — the standard Acosta AI terms of service and
-            privacy policy that apply to individual consumer accounts.
+            <strong className="text-foreground">Personal Terms</strong> — the standard Acosta AI{" "}
+            <Link href="/terms" className="link-wipe font-medium text-primary">Terms of Service</Link>,{" "}
+            <Link href="/billing-terms" className="link-wipe font-medium text-primary">Billing Terms of Service</Link> and{" "}
+            <Link href="/privacy" className="link-wipe font-medium text-primary">Privacy Policy</Link> that apply to individual consumer accounts.
           </>,
         ]}
       />
@@ -386,8 +388,10 @@ export function EnterpriseTermsContent() {
         secure; the Customer should use SSO, strong passwords, and timely offboarding where possible.
       </SubSection>
       <SubSection title="8.5 Data location & subprocessors">
-        The Platform uses infrastructure providers (including cloud hosting and AI model providers). Details of
-        subprocessors and data handling can be provided on request.
+        The Platform uses infrastructure providers (including cloud hosting and AI model providers). Our current list of
+        subprocessors, with what each receives and where it is located, is published at{" "}
+        <Link href="/subprocessors" className="link-wipe font-medium text-primary">acosta-ai.com/subprocessors</Link>.
+        Further details on data handling can be provided on request.
       </SubSection>
 
       <SectionHeader icon={Scale} title="9. Intellectual property" />

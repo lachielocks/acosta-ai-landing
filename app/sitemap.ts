@@ -8,6 +8,8 @@ const pages = [
   { path: "/privacy", changeFrequency: "monthly" as const, priority: 0.5 },
   { path: "/safety", changeFrequency: "monthly" as const, priority: 0.5 },
   { path: "/terms", changeFrequency: "monthly" as const, priority: 0.5 },
+  { path: "/billing-terms", changeFrequency: "monthly" as const, priority: 0.5 },
+  { path: "/subprocessors", changeFrequency: "monthly" as const, priority: 0.4 },
   { path: "/enterprise-terms", changeFrequency: "monthly" as const, priority: 0.4 },
 ];
 

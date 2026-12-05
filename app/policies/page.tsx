@@ -17,14 +17,26 @@ const cards = [
   {
     title: "Terms of Service",
     description:
-      "The rules around acceptable use, billing, content ownership, and platform responsibilities.",
+      "The rules around acceptable use, academic integrity, content ownership, and platform responsibilities.",
     href: "/terms",
   },
   {
-    title: "Enterprise Terms",
+    title: "Billing Terms of Service",
+    description:
+      "What you pay, when you're charged, how to cancel, and how refunds work.",
+    href: "/billing-terms",
+  },
+  {
+    title: "Enterprise Terms of Service",
     description:
       "Terms for schools, districts, and institutions licensing Acosta AI through Transnology.",
     href: "/enterprise-terms",
+  },
+  {
+    title: "Subprocessors",
+    description:
+      "Every outside company that receives your information, what it gets, and where it is located.",
+    href: "/subprocessors",
   },
 ];
 
@@ -46,7 +58,7 @@ export default function PoliciesPage() {
             Trust Centre
           </h1>
           <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
-            Transparency is at the core of Acosta AI. Explore our commitments to privacy, safety guardrails, consumer terms, and enterprise agreements.
+            Transparency is at the core of Acosta AI. Explore our commitments to privacy, safety guardrails, consumer and billing terms, enterprise agreements, and the companies that help us run Acosta.
           </p>
         </div>
 
