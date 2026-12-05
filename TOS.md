@@ -64,7 +64,7 @@ Acosta AI is a tutor, not a ghostwriter. Even with answer mode on, you strictly 
 
 We reserve the right to enforce fair usage limits on "Unlimited" tiers to prevent abuse (e.g., botting) that degrades service for others.
 
-For payment issues, contact [payments@acosta-ai.com](mailto:payments@acosta-ai.com).
+For payment issues, contact [billing@transnology.co](mailto:billing@transnology.co).
 
 ## 4. AI Limitations & Liability
 

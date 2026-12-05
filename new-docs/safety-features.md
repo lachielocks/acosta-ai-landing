@@ -1,7 +1,7 @@
 # Safety Features
 
-**Version:** 1.0  
-**Effective date:** 4 September 2026  
+**Version:** 1.1  
+**Effective date:** 5 December 2026  
 **Applies to:** All users of Acosta AI, including consumer accounts and Authorised Users under enterprise arrangements.
 
 *“Safety and ethics are foundational pillars. Explore built-in guardrails for Academic Integrity, Crisis Detection, and the Acosta Guardian wellbeing system.”*
@@ -33,12 +33,18 @@ Acosta AI is an educational tool designed to foster independent thought.
 
 We prioritize the mental health of our users above all else.
 - **Recognizes distress:** The AI is trained to recognize signs of self-harm, severe distress, or depressive language in prompts.
-- **Supportive overlays:** When a crisis is detected, the system overrides standard responses and triggers supportive intervention overlays.
-- **Direct resources:** We provide immediate, direct links to crisis lifelines and mental health support services.
+- **Supportive notifications & cards:** When a crisis is detected, the system shows a sticky support notification alongside a compact in-chat card, plus a slim reopen chip in the thread after dismissing.
+- **Direct resources:** We provide one-tap links to Lifeline (`13 11 14`), Kids Helpline (`1800 55 1800` and website), and Beyond Blue.
 
 ---
 
-### 4. PII Protection
+### 4. Smoking and vaping
+
+Many Acosta users are school students. If someone asks whether they should smoke, vape, or try nicotine products, Acosta is instructed to say no clearly and briefly, without lecturing or insulting them, and shows a dismissible quit-support notification (at most once per chat) with one-tap links to Quitline (`13 7848`) and [iCanQuit](https://www.icanquit.com.au/), plus a slim reopen chip in the thread. Factual or school assignment questions still get a straight educational answer, including the harms, without showing the quit notification.
+
+---
+
+### 5. PII Protection
 
 Protecting Personally Identifiable Information (PII) is critical, especially for younger students.
 - **Pre-send scanning:** The platform scans messages for highly sensitive data before sending them to the AI models.
@@ -47,7 +53,7 @@ Protecting Personally Identifiable Information (PII) is critical, especially for
 
 ---
 
-### 5. Responsible Imagery
+### 6. Responsible Imagery
 
 Image generation (powered by our AI partners) comes with strict guardrails.
 - **SynthID watermarking:** All AI-generated images contain SynthID watermarks to ensure transparency and traceability.
@@ -56,13 +62,21 @@ Image generation (powered by our AI partners) comes with strict guardrails.
 
 ---
 
-### 6. Session Security
+### 7. Session Security
 
 To protect your account and data—especially if you are using shared computers in a school library or classroom—Acosta AI features automatic session management.
 - **Inactivity Timeout:** We automatically log you out after a period of inactivity.
 - **Configurable:** This interval is configurable in your Settings, defaulting to 30 minutes.
 
 ---
+
+### 8. Shared spaces
+
+Classes, study groups and Live Quiz exist so people can study together. Class chat and similar messages are checked against a language filter to keep them school-appropriate. If someone behaves badly, you can leave the group and tell us.
+
+---
+
+For how these systems use your information, see our [Privacy Policy](https://acosta-ai.com/privacy). For the rules for using Acosta, see our [Terms of Service](https://acosta-ai.com/terms).
 
 For any safety concerns, bug reports, or to flag inappropriate behavior, please contact: **[support@acosta-ai.com](mailto:support@acosta-ai.com)**.
 

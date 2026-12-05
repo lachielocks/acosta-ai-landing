@@ -198,9 +198,9 @@ There are two kinds of email from us.
 - Transnology Updates: what we're building and launching; and
 - Overclock: The Newsletter: weekly technology news.
 
-When you sign up, the box "Email me updates and news" is ticked for you. If you leave it ticked, you're subscribed to all four topics. If you untick it, you're subscribed to none. You can change any topic at any time in Settings, or use the unsubscribe link in any update email. We'll stop within a reasonable time, and no later than the law requires.
+When you sign up, the box "Email me updates and news" is ticked for you. If you leave it ticked, you're subscribed to all four topics. If you untick it, you still become a contact so we can send service emails, but you won't get the optional topics. You can change any topic at any time in Settings, or use the unsubscribe link in any update email. We'll stop within a reasonable time, and no later than the law requires.
 
-We use Resend to hold our email list and send email. It stores your name, email address and topic choices. Deleting your Acosta account doesn't automatically remove your email from Resend. If you want it removed, email [support@acosta-ai.com](mailto:support@acosta-ai.com) and we'll delete it.
+We use Resend to hold our email list and send email. It stores your name, email address and topic choices. When you delete your Acosta account, we also remove your email from that list. If it is still there afterwards, email [support@acosta-ai.com](mailto:support@acosta-ai.com) and we'll delete it.
 
 ---
 

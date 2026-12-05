@@ -26,7 +26,7 @@ Acosta AI has three plans:
 - **Go**, a paid plan with more capacity; and
 - **Max**, a paid plan with the highest limits.
 
-Go and Max can be billed monthly or annually. What each plan includes, and its current price, is shown on the Pricing page in the app before you pay, and again at checkout. All prices are in Australian dollars (AUD). Where GST applies, it is included in the price shown.
+Go and Max can be billed monthly or annually. What each plan includes, and its current price, is shown on the Pricing page in the app before you pay, and again at checkout. All prices are in Australian dollars (AUD). Prices include no GST, because we are not registered for GST. If we register later, we will give you notice before GST is added to any price.
 
 The price you see at checkout is the price you pay. Checkout also shows how much you'll pay today and, for a subscription, the amount and date of your next charge.
 
@@ -71,7 +71,7 @@ The checkout screen shows the date your trial ends and the amount that will be c
 
 You can cancel a subscription yourself, online, at any time. You don't need to contact us.
 
-To cancel, open Pricing → Billing in the app and choose to cancel your plan. We ask you to pick a short reason for cancelling and then confirm. You can also manage your payment method and invoices in the same place.
+To cancel, open Pricing → Billing in the app and choose to cancel your plan. We may ask you for a short reason, which you can skip, and then you confirm. You can also manage your payment method and invoices in the same place.
 
 When you cancel:
 
@@ -125,7 +125,7 @@ If a payment doesn't go through, for example because your card has expired or be
 
 ## 11. Taxes
 
-Prices include GST where GST applies. Invoices and receipts show the amount you paid. If you need a tax invoice for a payment, you can download an invoice from Pricing → Billing or email [billing@transnology.co](mailto:billing@transnology.co).
+We are not registered for GST, so prices include no GST. Invoices and receipts show the amount you paid. If we register for GST later, we will give you notice before it applies to a payment. If you need a receipt, you can download an invoice from Pricing → Billing or email [billing@transnology.co](mailto:billing@transnology.co).
 
 ---
 
