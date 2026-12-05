@@ -82,7 +82,7 @@ When you cancel:
 
 If you can't cancel online for some reason, email [billing@transnology.co](mailto:billing@transnology.co) from the email address on your account and we'll cancel it for you.
 
-Deleting your account also cancels your personal subscription.
+If you choose to delete your account, that cancels any personal subscription immediately and the plan ends straight away. A voluntary or change-of-mind deletion is not refunded or prorated for the time left on the period. This doesn't affect your rights under the Australian Consumer Law, including the refund rights in section 7. To use the rest of what you've paid for, cancel your plan in billing settings first and delete your account once the plan has run out.
 
 ---
 
@@ -92,7 +92,7 @@ Nothing in these Billing Terms limits your rights under the Australian Consumer 
 
 Apart from your legal rights:
 
-- **Subscriptions** are generally not refunded for the part of a billing period that has already started, because cancelling keeps your access until the end of that period. If you were charged for a renewal you didn't expect, contact us promptly and we will consider a refund.
+- **Subscriptions** are generally not refunded for the part of a billing period that has already started. If you cancel in billing settings, you keep access until the end of that period. If you choose to delete your account because you've changed your mind, we don't refund or prorate the remaining period. This doesn't affect your rights under the Australian Consumer Law, as set out above. If you were charged for a renewal you didn't expect, contact us promptly and we will consider a refund.
 - **Top-ups** (one-time boost packs) are generally not refundable once you've used any of the credits in them.
 - **Gift passes** are generally not refundable once the code has been redeemed.
 - **Supporter badge payments and donations** are voluntary contributions and are generally not refundable.
