@@ -1,7 +1,7 @@
 # Acosta AI — Subprocessors
 
-**Version:** 1.0  
-**Effective date:** 5 December 2026  
+**Version:** 1.1  
+**Effective date:** 7 December 2026  
 **Applies to:** Everyone who uses Acosta AI, and organisations that license it
 
 *“Every outside company that receives your information or your requests when you use Acosta AI, what it gets, and where it is.”*
@@ -10,7 +10,7 @@
 
 ## 1. About this list
 
-To run Acosta AI we use other companies (**subprocessors**) for hosting, sign-in, AI models, payments, email and a few smaller jobs. This page lists all of them, including small ones such as fonts and weather. For each one it says what we use it for, what information it receives, and where it is located.
+To run Acosta AI we use other companies (**subprocessors**) for hosting, sign-in, AI models, payments, email, error monitoring and a few smaller jobs. This page lists all of them, including small ones such as fonts and weather. For each one it says what we use it for, what information it receives, and where it is located.
 
 Where we don't control or can't confirm a location, we say **not specified** rather than guess. Many of these companies are based overseas or process data overseas. Our [Privacy Policy](https://acosta-ai.com/privacy) explains how that works under the Australian Privacy Principles (APP 8).
 
@@ -30,6 +30,7 @@ We update this list when we add or remove a provider. If you have questions, ema
 | **Google (Firebase)**: App Check | Checks that requests come from the real Acosta app | A short-lived check token | Not specified |
 | **Vercel** | Hosts the Acosta web app and our server functions | Every request to Acosta, including IP address and device details, and the content of requests that our servers process (such as chat messages) as they pass through | Server functions run in Sydney, Australia (syd1). Static files are served from Vercel's global network |
 | **Vercel**: Web Analytics and Speed Insights | Counts page visits and measures how fast the app loads | Page address, referrer, browser and device type, country, and performance measurements. No chat content | Not specified |
+| **Sentry** (Functional Software, Inc.) | Error and performance monitoring, so we can find and fix crashes | Error details (such as a stack trace and which release it happened in), device and browser information, and a pseudonymous account id. We don't send your email, name, IP address, chat messages, prompts or AI replies | United States |
 | **Cloudflare** | DNS for our domains and protection against attacks | Request details such as IP address (traffic to our domains) | Global network |
 | **Cloudflare**: Turnstile | Checks that a visitor is a real person before issuing an App Check token | A challenge result, IP address and browser details | Global network |
 

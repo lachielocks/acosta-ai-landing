@@ -1,7 +1,7 @@
 # Acosta AI — Privacy Policy
 
-**Version:** 2.0  
-**Effective date:** 5 December 2026  
+**Version:** 2.1  
+**Effective date:** 7 December 2026  
 **Applies to:** Everyone who uses Acosta AI, with or without an account, including students, teachers, parents and other account holders
 
 *“What we collect, why, who we share it with, where it goes, and the control you have over it.”*
@@ -74,6 +74,7 @@ In short:
 - Technical records of AI requests, such as which model handled a request, how long it took and how many tokens it used, kept for about 30 days. These records are for reliability and cost control.
 - Your device and connection details such as IP address, browser type and country, which our hosting and security providers receive when you use Acosta.
 - Simple page-visit and performance statistics from Vercel Web Analytics and Speed Insights.
+- Error and performance reports sent to Sentry (Functional Software, Inc.) when something goes wrong or a page is slow, including a stack trace, device and browser details, and a pseudonymous account id. We don't send your email, name, IP address, chat messages, prompts or AI replies.
 - In Exam Simulator, a note when you switch away from the exam, to support exam integrity.
 - Your app settings and preferences.
 
@@ -132,6 +133,7 @@ Acosta AI stores your account and saved content mainly in Google Cloud in Sydney
 - **Resend**, for email;
 - **Google** and **Cloudflare** services for sign-in, file storage, security checks and our domains;
 - **Vercel**, for hosting and page statistics;
+- **Sentry** (Functional Software, Inc., United States), for error and performance monitoring. It receives error details, device and browser information, and a pseudonymous account id. We do not send IP addresses, and we do not send chat messages, prompts or AI replies;
 - providers for features you use, such as Notion, Craft, GitHub, YouTube, Open-Meteo and BigDataCloud; and
 - providers of fonts, code libraries and images that your browser loads directly, such as Google Fonts, esm.sh, jsDelivr and Wikimedia.
 
@@ -214,7 +216,7 @@ Acosta uses a small number of cookies and your browser's local storage. We don't
 - **acosta_skip_landing** (1 year): your choice to skip the landing page.
 - **Guest chats.** If you use Acosta without an account, your chats are saved in your browser's local storage on that device, and your guest messages are still sent to our servers and AI providers so you get a reply. Your guest chats move into your account if you sign up. If you clear your browser data, they are lost.
 - **On your device.** Drafts, offline study resources, recently used accounts for faster sign-in, notices you've seen, and your preferences are kept in your browser's storage.
-- **Analytics.** Vercel Web Analytics and Speed Insights collect aggregate page and performance data without identifying you across sites.
+- **Analytics.** Vercel Web Analytics and Speed Insights collect aggregate page and performance data without identifying you across sites. Sentry collects error and performance data as described in section 2.7, using a pseudonymous account id rather than advertising cookies.
 
 You can clear cookies and local storage in your browser settings. Some features, such as staying signed in, then won't work until you sign in again.
 
