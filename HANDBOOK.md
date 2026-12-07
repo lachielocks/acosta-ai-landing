@@ -47,6 +47,7 @@ Open [http://localhost:3000](http://localhost:3000). The current site source doe
 | `app/` | Next.js routes, metadata, global styles, sitemap, and robots rules |
 | `components/landing/` | Landing page sections |
 | `components/legal/` | Public policy and legal page components |
+| `docs/` | Source Markdown for Trust Centre legal pages |
 | `components/season/` | Seasonal presentation and theme behavior |
 | `components/ui/` | Reusable interface components |
 | `lib/` | Site URLs and shared helpers |
@@ -54,4 +55,4 @@ Open [http://localhost:3000](http://localhost:3000). The current site source doe
 
 ## License
 
-There is currently no `LICENSE` file in this repository. Public visibility does not grant permission to reuse or redistribute the code; check with the repository owner before doing so.
+This repository includes a `LICENSE` file. Public visibility does not by itself grant permission to reuse or redistribute the code; check the license and with the repository owner before doing so.

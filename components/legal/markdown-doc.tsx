@@ -7,7 +7,7 @@ import type { ReactNode } from "react";
 import type { PolicyMeta } from "@/components/legal/policy-page-shell";
 
 /**
- * Legal documents live as Markdown in /new-docs (copied from the app repo's /docs).
+ * Legal documents live as Markdown in /docs (copied from the app repo's /docs).
  * This reads one at build time and renders the small subset of Markdown they use:
  * headings, paragraphs, lists, tables, rules, bold, italics, code and links.
  */
@@ -18,7 +18,7 @@ export interface LegalDoc {
 }
 
 export function readLegalDoc(file: string): LegalDoc {
-  const raw = fs.readFileSync(path.join(process.cwd(), "new-docs", file), "utf8");
+  const raw = fs.readFileSync(path.join(process.cwd(), "docs", file), "utf8");
   const field = (label: string) =>
     new RegExp(`^\\*\\*${label}:\\*\\*\\s*(.+?)\\s*$`, "m").exec(raw)?.[1] ?? "";
   const summary = /^\*[“"](.+)[”"]\*\s*$/m.exec(raw)?.[1] ?? "";

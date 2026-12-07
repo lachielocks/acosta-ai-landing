@@ -5,6 +5,7 @@ import { Comic_Neue, Instrument_Sans, Instrument_Serif, JetBrains_Mono } from 'n
 // April Fools only (see globals.css html[data-season="april_fools"]); not preloaded, so other days never download it.
 const comicNeue = Comic_Neue({ subsets: ['latin'], weight: ['400', '700'], variable: '--font-fools', preload: false, display: 'swap' })
 import { Analytics } from '@vercel/analytics/next'
+import { SHARE_IMAGE, SHARE_IMAGE_ALT, SHARE_IMAGE_URL } from '@/lib/site'
 import { PageTransitionProvider } from '@/components/page-transition-provider'
 import './globals.css'
 
@@ -26,8 +27,6 @@ const jetbrainsMono = JetBrains_Mono({
 
 const shareTitle = 'Acosta AI'
 const shareDescription = 'Education-first AI for students — think, study, and explore.'
-const shareImage = 'https://acosta-ai.com/og-image.png'
-const shareImageAlt = 'Acosta AI’s Learn smarter headline above a chat prompt, framed by a blue and purple glow.'
 
 export const metadata: Metadata = {
   openGraph: {
@@ -36,13 +35,13 @@ export const metadata: Metadata = {
     title: shareTitle,
     description: shareDescription,
     url: 'https://acosta-ai.com',
-    images: [{ url: shareImage, width: 1200, height: 630, alt: shareImageAlt }],
+    images: [SHARE_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: shareTitle,
     description: shareDescription,
-    images: [{ url: shareImage, alt: shareImageAlt }],
+    images: [{ url: SHARE_IMAGE_URL, alt: SHARE_IMAGE_ALT }],
   },
   metadataBase: new URL('https://www.acosta-ai.com'),
   title: 'Acosta AI - Learn Smarter',

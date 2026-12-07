@@ -6,7 +6,7 @@ import { SeasonDecor } from "@/components/season/season-decor";
 import { SeasonProvider } from "@/components/season/season-provider";
 import { ThanksContent } from "@/components/landing/thanks-content";
 import { Reveal } from "@/components/ui/reveal";
-import { SITE_URL } from "@/lib/site";
+import { SHARE_IMAGE, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Thanks | Acosta AI",
@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     siteName: "Acosta AI",
     type: "article",
     locale: "en_AU",
+    images: [SHARE_IMAGE],
   },
 };
 
