@@ -47,9 +47,10 @@ Many Acosta users are school students. If someone asks whether they should smoke
 ### 5. PII Protection
 
 Protecting Personally Identifiable Information (PII) is critical, especially for younger students.
-- **Pre-send scanning:** The platform scans messages for highly sensitive data before sending them to the AI models.
-- **Data detection:** Automatically detects phone numbers, credit cards, government IDs, and API keys.
-- **Redaction:** Offers one-click redaction tools to ensure students don't accidentally leak private information.
+- **Pre-send scanning:** Before a chat message is sent to an AI model, Acosta checks its text for likely personal or account details.
+- **Data detection:** The check looks for Australian and New Zealand phone numbers, email addresses, Luhn-valid card numbers, Australian Tax File Numbers, Medicare numbers, basic street addresses, and common API keys or long secret tokens. It avoids common maths expressions and quiz-number contexts.
+- **Redaction choice:** If a match is found, an inline warning offers to replace each match with a descriptive placeholder, or let the message through unchanged.
+- **Scope:** The composer check scans message text, not uploaded file contents. Memory saves have a separate server-side check that redacts detected details before writing them to the account.
 
 ---
 

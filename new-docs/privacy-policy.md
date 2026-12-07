@@ -80,7 +80,7 @@ In short:
 
 ### 2.8 Sensitive information
 
-We don't ask you for sensitive information such as health details, but you might share some in a chat. Please only share what you're comfortable with. Acosta scans messages for highly sensitive data such as phone numbers, card numbers and government IDs before sending them to the AI, and offers a one-click redaction. Our safety systems also look for signs of distress in what you write so that we can show support links (see section 8).
+We don't ask you for sensitive information such as health details, but you might share some in a chat. Please only share what you're comfortable with. Before sending chat text to an AI model, Acosta checks for likely Australian or New Zealand phone numbers, email addresses, card numbers, Australian Tax File Numbers, Medicare numbers, basic street addresses and common API keys or long secret tokens. You can replace detected details with placeholders or send the message unchanged. This check doesn't scan the contents of uploaded files. Saved memories are also checked on the server and any detected matches are replaced before they are written to your account. Our safety systems also look for signs of distress in what you write so that we can show support links (see section 8).
 
 ---
 
