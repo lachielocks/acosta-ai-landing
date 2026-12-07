@@ -1,6 +1,6 @@
 # Acosta AI — Privacy Policy
 
-**Version:** 2.1  
+**Version:** 2.2  
 **Effective date:** 7 December 2026  
 **Applies to:** Everyone who uses Acosta AI, with or without an account, including students, teachers, parents and other account holders
 
@@ -32,7 +32,7 @@ In short:
 - Your name and email address, and your phone number if you add one.
 - Your sign-in method, such as password, emailed code, passkey, or Google, Microsoft or GitHub. If you use a password, it is stored in hashed form by our sign-in provider. If you add an authenticator app or a passkey for extra security, we store the details needed to check it.
 - Your year level, your general location (state and country), your subjects and your study goals, from onboarding and Settings. We use these to match answers to your curriculum and region.
-- Your email topic choices (see section 9).
+- Your email topic choices (see section 10).
 - A sign-up number that records the order in which people joined.
 - Optional: a profile photo and short bio. They are only shown to other members of your classes and study groups if you turn on sharing in Settings → Account.
 
@@ -80,7 +80,7 @@ In short:
 
 ### 2.8 Sensitive information
 
-We don't ask you for sensitive information such as health details, but you might share some in a chat. Please only share what you're comfortable with. Acosta scans messages for highly sensitive data such as phone numbers, card numbers and government IDs before sending them to the AI, and offers a one-click redaction. Our safety systems also look for signs of distress in what you write so that we can show support links (see section 7).
+We don't ask you for sensitive information such as health details, but you might share some in a chat. Please only share what you're comfortable with. Acosta scans messages for highly sensitive data such as phone numbers, card numbers and government IDs before sending them to the AI, and offers a one-click redaction. Our safety systems also look for signs of distress in what you write so that we can show support links (see section 8).
 
 ---
 
@@ -95,7 +95,21 @@ We collect information:
 
 ---
 
-## 4. Why we use it
+## 4. If you don't give us information
+
+You don't have to give us personal information, and some pages can be viewed without an account.
+
+To create an account you need an email address or a sign-in provider (Google, GitHub or Microsoft). Without one, you can't use features that need an account.
+
+Optional details, such as profile information, connected apps, location for the weather widget, or the microphone for voice, can be skipped. The related feature just won't work.
+
+Without payment details you can't start a trial or a paid plan, but you can keep using the free plan.
+
+If you ask us to delete information we need to run your account, we may have to close the account.
+
+---
+
+## 5. Why we use it
 
 We use personal information to:
 
@@ -103,7 +117,7 @@ We use personal information to:
 - provide Acosta AI, including generating AI replies, remembering your preferences, marking work and running classes, groups and quizzes;
 - keep users safe, including detecting distress, filtering inappropriate content in shared spaces, and preventing abuse and fraud;
 - apply plan limits, take payments and send receipts;
-- send you service emails and, if you've opted in, product news (see section 9);
+- send you service emails and, if you've opted in, product news (see section 10);
 - reply to support requests and complaints;
 - measure reliability, speed and cost, and improve Acosta; and
 - meet legal obligations.
@@ -112,7 +126,7 @@ We only use or disclose personal information for the reason we collected it, for
 
 ---
 
-## 5. Who we share it with
+## 6. Who we share it with
 
 We share information only as needed to run Acosta, including with:
 
@@ -124,7 +138,7 @@ We share information only as needed to run Acosta, including with:
 
 ---
 
-## 6. Sending information overseas (APP 8)
+## 7. Sending information overseas (APP 8)
 
 Acosta AI stores your account and saved content mainly in Google Cloud in Sydney, and our app servers run in Sydney where Vercel allows. But some of the companies we use process information outside Australia, mostly in the United States, and the exact locations are not always specified by them or under our control. This includes:
 
@@ -143,15 +157,15 @@ Before we send personal information overseas, we take reasonable steps to make s
 
 ---
 
-## 7. Automated decisions and AI
+## 8. Automated decisions and AI
 
 Acosta AI is built on AI models and automated systems that use your personal information. Under APP 1.7 to 1.9, we explain the kinds of decisions made, or substantially made, by computer programs that could significantly affect your rights or interests.
 
-### 7.1 What information feeds the AI
+### 8.1 What information feeds the AI
 
 When you chat or use a study tool, the AI can use your messages and files, your year level, subjects and general location, your memories (if Memory is on), and class or task content you're working on, to write a reply tailored to you.
 
-### 7.2 Automated decisions we make
+### 8.2 Automated decisions we make
 
 | Decision | What it uses | What it affects |
 |---|---|---|
@@ -165,13 +179,13 @@ When you chat or use a study tool, the AI can use your messages and files, your 
 
 We don't automatically suspend or close accounts. A person decides on suspension and termination.
 
-### 7.3 Human review
+### 8.3 Human review
 
 If you think an automated result is wrong, for example a mark, a blocked message or a limit that looks incorrect, email [support@acosta-ai.com](mailto:support@acosta-ai.com) and a person will look at it. AI replies can be wrong, so please check anything important.
 
 ---
 
-## 8. Children and young people
+## 9. Children and young people
 
 Acosta AI is used by school students, including primary school children. We don't ask for date of birth, and we don't verify age. When you create an account, you confirm that you are 13 or older, or that you have permission from a parent or guardian. If you are under 13, a parent, guardian or your school should be involved in setting up and supervising your use of Acosta. If you're under 18, please read this policy with a parent, guardian or teacher.
 
@@ -187,7 +201,7 @@ We are watching Australia's developing rules for children's online privacy, and 
 
 ---
 
-## 9. Emails and marketing
+## 10. Emails and marketing
 
 There are two kinds of email from us.
 
@@ -206,7 +220,7 @@ We use Resend to hold our email list and send email. It stores your name, email 
 
 ---
 
-## 10. Cookies, local storage and similar technology
+## 11. Cookies, local storage and similar technology
 
 Acosta uses a small number of cookies and your browser's local storage. We don't use advertising or cross-site tracking cookies.
 
@@ -222,7 +236,7 @@ You can clear cookies and local storage in your browser settings. Some features,
 
 ---
 
-## 11. How long we keep information
+## 12. How long we keep information
 
 - **Your content and account information:** for as long as your account is open, unless you delete it sooner. You can delete individual chats, decks, plans and other items yourself.
 - **Clear chat history** (Settings → Security → Your data) deletes your conversations and chat files, and keeps your account, memories, settings and study work.
@@ -237,7 +251,7 @@ If you can't sign in, email [support@acosta-ai.com](mailto:support@acosta-ai.com
 
 ---
 
-## 12. Security and data breaches
+## 13. Security and data breaches
 
 We protect personal information with measures such as encrypted connections, access rules on our database and files, App Check and bot checks, two-step and passkey sign-in options, and access limited to the people who need it. No online service is completely secure. Please use a strong password, or a passkey, and don't share your account.
 
@@ -245,7 +259,7 @@ If there is a data breach that is likely to cause serious harm to people whose i
 
 ---
 
-## 13. Accessing and correcting your information
+## 14. Accessing and correcting your information
 
 You can see and change most of your information in Settings, including your profile, memories, email topics and connected apps.
 
@@ -253,7 +267,7 @@ You can also ask us for a copy of the personal information we hold about you, or
 
 ---
 
-## 14. Complaints
+## 15. Complaints
 
 If you have a privacy concern or complaint, email [support@acosta-ai.com](mailto:support@acosta-ai.com) and we'll aim to respond within 30 days.
 
@@ -261,13 +275,13 @@ If you're not satisfied with our response, you can complain to the Office of the
 
 ---
 
-## 15. Changes to this policy
+## 16. Changes to this policy
 
 We may update this policy as Acosta changes or the law changes. We'll publish the new version with a new effective date at [acosta-ai.com/privacy](https://acosta-ai.com/privacy). If a change is significant, we'll also tell you in the app or by email.
 
 ---
 
-## 16. Contact
+## 17. Contact
 
 For privacy questions, access or correction requests, data exports or help deleting your account:
 
